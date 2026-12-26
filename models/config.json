@@ -1,0 +1,11 @@
+{
+  "orient_imgsz": 224,
+  "fields_imgsz": 800,
+  "digits_imgsz": 416,
+  "orient_classes": {
+    "0": "0",
+    "1": "180",
+    "2": "270",
+    "3": "90"
+  }
+}

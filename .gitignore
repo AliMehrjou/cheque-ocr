@@ -1,0 +1,16 @@
+# مدل‌های سنگین (در بخش Releases آپلود می‌شوند)
+models/*.onnx
+source_weights_pt/
+*.pt
+*.onnx
+*.zip
+
+# فایل‌های محیط پایتون
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# برای حفظ حریم خصوصی، عکس‌های واقعی چک وارد Git نشوند
+samples/
